@@ -12,7 +12,8 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <mainClass>com.oracle.labs.GenerateTextExample</mainClass>
-    <native-maven-plugin.version>0.11.0</native-maven-plugin.version>
+    <native-maven-plugin.version>1.1.12</native-maven-plugin.version>
+    <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
   </properties>
 
   <build>
@@ -20,10 +21,9 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.8.1</version>
+        <version>${maven-compiler-plugin.version}</version>
         <configuration>
-          <source>25</source>
-          <target>25</target>
+          <release>25</release>
         </configuration>
       </plugin>
       <plugin>
