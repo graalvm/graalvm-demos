@@ -1,6 +1,6 @@
 GraalVM on AWS Lambda Demo
 ====================
-This demo will walk you through the processes for deploying both Java 21 and Native Image applications onto the AWS Lambda platform. In this demo, you will deploy a simple "Hello World" HTTP application and have the ability to compare how the versions of the application compare based on speed and size.
+This demo will walk you through deploying Java 25 and Native Image applications to AWS Lambda. It uses a simple "Hello World" HTTP application to compare startup time and package size.
 
 Prerequisites
 ----------------------
@@ -40,7 +40,7 @@ public class HomeController {
 
 This code implements the actual RESTful "Hello World" functionality and is the code that snippet which is executed when a request is made to Lambda function. It produces the "Hello World" string when a GET request is made to the function's URL.
 
-Deploying as a Java 21 Application (.jar)
+Deploying as a Java 25 Application (.jar)
 ----------------------
 1. Navigate to the directory for this demo:
 ```sh
@@ -55,7 +55,7 @@ cd graalvm-demos/native-aws-lambda
 
 ![AWS dashboard](img/Create%20function.png)
 
-5.	Select “Author from scratch”, choose a name for your function, select “Java 21 as the runtime, and select “x86_64” as the architecture, then click the "Create function" button
+5.	Select “Author from scratch”, choose a name for your function, select “Java 25” as the runtime, and select “x86_64” as the architecture, then click the "Create function" button
 
 ![Create function](img/myFunction.png)
 
@@ -64,7 +64,7 @@ cd graalvm-demos/native-aws-lambda
 ![Code upload](img/JAR%20upload.png)
 
 7.	Click upload and navigate to where you stored the function.jar file that you downloaded then select “upload” and “save”
-8.	Under “Runtime settings”, click “Edit” and input “io.micronaut.function.aws.proxy.MicronautLambdaHandler” as the Handler
+8.	Under “Runtime settings”, click “Edit” and input “io.micronaut.function.aws.proxy.payload1.ApiGatewayProxyRequestEventFunction” as the Handler
 
 ![Runtime settings](img/handler%20java.png)
 
@@ -107,7 +107,7 @@ cd graalvm-demos/native-aws-lambda
 ![AWS dashboard](img/Create%20function.png)
 
 4.	Select the “Create function” button in the top-right corner
-5.	Select “Author from scratch”, choose a name for your function, select “Provide your own bootstrap on Amazon Linux 2” as the runtime, and choose “x86_64” as the architecture
+5.	Select “Author from scratch”, choose a name for your function, select “Provide your own bootstrap on Amazon Linux 2023” (`provided.al2023`) as the runtime, and choose “x86_64” as the architecture
 
 ![Create function](img/myNativeImageFunc.png)
 
@@ -116,7 +116,7 @@ cd graalvm-demos/native-aws-lambda
 ![Code upload](img/zip%20upload.png)
 
 7.	Click upload and navigate to where you stored the function.zip file that you created then select “upload” and “save”
-8.	Under “Runtime settings”, click “Edit” and input “io.micronaut.function.aws.proxy.MicronautLambdaHandler” as the Handler
+8.	Under “Runtime settings”, click “Edit” and input “io.micronaut.function.aws.proxy.payload1.ApiGatewayProxyRequestEventFunction” as the Handler
 
 ![Runtime settings](img/handler%20linux.png)
 
