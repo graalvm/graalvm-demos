@@ -10,7 +10,7 @@ The [_pom.xml_](pom.xml) file includes necessary dependents (such as the [OCI Ja
 > For more information, see [Generative AI](https://docs.oracle.com/iaas/Content/generative-ai/home.htm).
 
 ## Prerequisites
-* [GraalVM](https://www.graalvm.org/downloads/).
+* [Oracle GraalVM for JDK 25 with Native Image](https://www.graalvm.org/downloads/).
 * You must have access to access to Generative AI resources in your tenancy/compartment.
 (For more information, see [Getting Access to Generative AI](https://docs.oracle.com/iaas/Content/generative-ai/iam-policies.htm).)
 

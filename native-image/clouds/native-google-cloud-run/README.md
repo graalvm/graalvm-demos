@@ -8,7 +8,7 @@ Ensure that you have the following installed and follow the linked instructions 
 - A Docker-API compatible container runtime such as [Rancher Desktop](https://docs.rancherdesktop.io/getting-started/installation/) or [Docker](https://www.docker.io/gettingstarted/)
     - Ensure that the daemon is actively running before beginning the demo
 - Google Cloud CLI: https://cloud.google.com/sdk/docs/install#linux
-- GraalVM: https://www.graalvm.org/downloads/
+- Oracle GraalVM for JDK 25 with Native Image: https://www.graalvm.org/downloads/
 
 **COMPATIBILITY**: Please note that this demo must be performed on an x86-based platform in order to properly function. Working through this demo on an ARM-based platform will result in the generation of a native executable that is not compatible with the platform.
 
